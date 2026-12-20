@@ -134,7 +134,7 @@ customer-shopping-behavior-analysis/
 
 1. **Clone the repository**
 ```bash
-git clone [https://github.com/](https://github.com/)<Tharmeem1999>/customer-shopping-behavior-analysis.git
+git clone [https://github.com/](https://github.com/)Tharmeem1999/customer-shopping-behavior-analysis.git
 cd customer-shopping-behavior-analysis
 
 ```
