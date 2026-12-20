@@ -78,8 +78,7 @@ Executed 10 SQL queries (`customer_behavior_sql_queries.sql`) to answer key busi
 
 The Power BI dashboard enables stakeholders to filter and explore customer behavior dynamically across categories, demographics, and subscription status.
 
-![Power BI Dashboard Preview](assets/dashboard_preview.png)
-*(Replace the path above with a screenshot of your Power BI dashboard.)*
+<img width="1368" height="843" alt="Screenshot 2026-12-20 154115" src="https://github.com/user-attachments/assets/a99728cd-3280-4bbf-8c3d-94dfce50be7c" />
 
 **Key Dashboard Highlights:**
 - **KPI Overview:** Total revenue, total customers (3,900), average purchase amount (\$59.76), and average review rating (3.75).
@@ -135,7 +134,7 @@ customer-shopping-behavior-analysis/
 
 1. **Clone the repository**
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/customer-shopping-behavior-analysis.git
+git clone [https://github.com/](https://github.com/)<Tharmeem1999>/customer-shopping-behavior-analysis.git
 cd customer-shopping-behavior-analysis
 
 ```
@@ -165,15 +164,6 @@ pip install pandas sqlalchemy psycopg2-binary jupyter
 6. **View the Dashboard & Deliverables**
 * Open the `.pbix` file in **Power BI Desktop** (update the PostgreSQL data source credentials if prompted).
 * Review the written project report and the Gamma `.pptx` presentation in the `reports/` folder.
-
-
-
-```
-
-All project details, feature engineering steps, SQL questions, baseline summary metrics (3,900 rows, \$59.76 mean purchase amount, 3.75 mean rating), and recommendations are drawn directly from your uploaded files[cite: 1, 2, 3, 4].
-
-**Before committing to GitHub, update these three items:**
-* Replace `<your-username>` in the clone command with your actual GitHub username.
 * Export a screenshot of your Power BI dashboard and save it to `assets/dashboard_preview.png` (or adjust the image path).
 * Make sure your actual notebook, `.pbix`, and `.pptx` filenames match the paths listed under **Repository Structure** (and double-check that your real PostgreSQL password is removed from the notebook before pushing).
 
