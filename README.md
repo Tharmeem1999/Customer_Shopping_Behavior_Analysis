@@ -120,6 +120,7 @@ customer-shopping-behavior-analysis/
 │   └── dashboard_preview.png
 └── README.md
 
+```
 ---
 
 ## How to Run
