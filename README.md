@@ -1,4 +1,3 @@
-```markdown
 # Customer Shopping Behavior Analysis
 
 An end-to-end data analytics project examining 3,900 customer transactions to uncover spending patterns, customer segments, product preferences, and subscription drivers for strategic retail decision-making.
@@ -120,8 +119,6 @@ customer-shopping-behavior-analysis/
 ├── assets/
 │   └── dashboard_preview.png
 └── README.md
-
-```
 
 ---
 
