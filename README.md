@@ -166,5 +166,3 @@ pip install pandas sqlalchemy psycopg2-binary jupyter
 * Review the written project report and the Gamma `.pptx` presentation in the `reports/` folder.
 * Export a screenshot of your Power BI dashboard and save it to `assets/dashboard_preview.png` (or adjust the image path).
 * Make sure your actual notebook, `.pbix`, and `.pptx` filenames match the paths listed under **Repository Structure** (and double-check that your real PostgreSQL password is removed from the notebook before pushing).
-
-```
