@@ -105,7 +105,7 @@ Based on the combined Python, SQL, and Power BI analysis, key strategic recommen
 customer-shopping-behavior-analysis/
 ├── data/
 │   └── customer_shopping_behavior.csv
-├── notebooks/
+├── notebook/
 │   └── customer_shopping_behavior_analysis.ipynb
 ├── sql/
 │   └── customer_behavior_sql_queries.sql
@@ -114,11 +114,9 @@ customer-shopping-behavior-analysis/
 ├── reports/
 │   ├── Business Problem Document.pdf
 │   ├── Customer Shopping Behavior Analysis.odt
-│   └── Customer_Shopping_Behavior_Presentation.pptx
-├── assets/
-│   └── dashboard_preview.png
+│   ├── Customer Shopping Behavior Analysis.pdf
+│   └── Customer-Shopping-Behavior-Presentation.pptx   
 └── README.md
-
 ```
 ---
 
@@ -136,14 +134,12 @@ customer-shopping-behavior-analysis/
 ```bash
 git clone [https://github.com/](https://github.com/)Tharmeem1999/customer_shopping_behavior_analysis.git
 cd customer_shopping_behavior_analysis
-
 ```
 
 
 2. **Install Python dependencies**
 ```bash
 pip install pandas sqlalchemy psycopg2-binary jupyter
-
 ```
 
 
